@@ -8,17 +8,17 @@
 longest_trip_oop/
 ├── main.py     # エントリーポイント
 ├── graph.py    # RailwayGraph クラス（グラフ管理）
-├── parser.py   # InputParser クラス（入力解析）
-└── solver.py   # LongestPathSolver クラス（探索ロジック）
+├── parse.py    # InputParser クラス（入力解析）
+└── solve.py    # LongestPathSolver クラス（探索ロジック）
 ```
 
 ## クラス設計
 
-| クラス              | ファイル    | 責務                                    |
-| ------------------- | ----------- | --------------------------------------- |
-| `RailwayGraph`      | `graph.py`  | 無向重み付きグラフのデータ管理          |
-| `InputParser`       | `parser.py` | 標準入力の解析とグラフ構築              |
-| `LongestPathSolver` | `solver.py` | DFS＋バックトラッキングによる最長路探索 |
+| クラス              | ファイル   | 責務                                    |
+| ------------------- | ---------- | --------------------------------------- |
+| `RailwayGraph`      | `graph.py` | 無向重み付きグラフのデータ管理          |
+| `InputParser`       | `parse.py` | 標準入力の解析とグラフ構築              |
+| `LongestPathSolver` | `solve.py` | DFS＋バックトラッキングによる最長路探索 |
 
 ## 実行方法
 
